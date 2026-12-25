@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icons/icon-192.png" width="96" height="96" alt="Зикр">
+<img src="icon-192.png" width="96" height="96" alt="Зикр">
 
 # Зикр — Кундалик зикрлар ҳисоблагичи
 
